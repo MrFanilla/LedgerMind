@@ -1,0 +1,276 @@
+po_number,vendor_name,amount,order_date
+PO-10001,Gingerstone Packaging,2042.56,2025-01-01
+PO-10002,Gingerstone Packaging,3250.22,2024-12-28
+PO-10003,Gingerstone Packaging,4009.21,2025-01-07
+PO-10004,Gingerstone Packaging,3344.63,2025-01-06
+PO-10005,Gingerstone Packaging,3549.43,2025-01-03
+PO-10006,Gingerstone Packaging,4919.71,2025-02-09
+PO-10007,Gingerstone Packaging,3775.02,2025-02-22
+PO-10008,Gingerstone Packaging,5169.26,2025-02-24
+PO-10009,Gingerstone Packaging,1587.11,2025-03-26
+PO-10010,Gingerstone Packaging,3607.73,2025-04-08
+PO-10011,Gingerstone Packaging,5296.98,2025-04-13
+PO-10012,Gingerstone Packaging,3712.18,2025-05-01
+PO-10013,Gingerstone Packaging,5305.29,2025-05-12
+PO-10014,Gingerstone Packaging,1931.66,2025-05-26
+PO-10015,Gingerstone Packaging,2570.78,2025-06-06
+PO-10016,Gingerstone Packaging,2772.91,2025-06-06
+PO-10017,Gingerstone Packaging,1527.61,2025-07-10
+PO-10018,Gingerstone Packaging,2697.91,2025-07-10
+PO-10019,Gingerstone Packaging,3397.92,2025-07-10
+PO-10020,Gingerstone Packaging,4923.12,2025-08-26
+PO-10021,Gingerstone Packaging,4414.43,2025-10-02
+PO-10022,Gingerstone Packaging,4656.20,2025-10-03
+PO-10023,Gingerstone Packaging,2668.82,2025-11-02
+PO-10024,Gingerstone Packaging,1974.78,2025-11-06
+PO-10025,Gingerstone Packaging,5003.17,2025-11-12
+PO-10026,Gingerstone Packaging,2017.02,2025-11-12
+PO-10027,Gingerstone Packaging,5459.03,2025-11-22
+PO-10028,Gingerstone Packaging,1647.69,2025-12-09
+PO-10029,Hollowbrook Freight,2588.12,2024-12-19
+PO-10030,Hollowbrook Freight,6918.38,2024-12-21
+PO-10031,Hollowbrook Freight,4209.64,2025-01-09
+PO-10032,Hollowbrook Freight,5952.19,2025-01-15
+PO-10033,Hollowbrook Freight,5681.12,2025-01-21
+PO-10034,Hollowbrook Freight,5205.96,2025-03-12
+PO-10035,Hollowbrook Freight,4340.93,2025-03-31
+PO-10036,Hollowbrook Freight,2170.71,2025-04-19
+PO-10037,Hollowbrook Freight,6484.54,2025-04-28
+PO-10038,Hollowbrook Freight,7064.84,2025-04-30
+PO-10039,Hollowbrook Freight,5121.70,2025-05-14
+PO-10040,Hollowbrook Freight,4222.94,2025-06-06
+PO-10041,Hollowbrook Freight,4541.31,2025-06-03
+PO-10042,Hollowbrook Freight,3813.75,2025-06-20
+PO-10043,Hollowbrook Freight,3630.25,2025-07-07
+PO-10044,Hollowbrook Freight,4421.66,2025-07-08
+PO-10045,Hollowbrook Freight,1686.83,2025-08-03
+PO-10046,Hollowbrook Freight,3806.27,2025-08-22
+PO-10047,Hollowbrook Freight,1558.54,2025-09-12
+PO-10048,Hollowbrook Freight,5447.41,2025-09-21
+PO-10049,Hollowbrook Freight,4690.14,2025-09-23
+PO-10050,Hollowbrook Freight,3361.84,2025-10-31
+PO-10051,Hollowbrook Freight,2304.64,2025-10-26
+PO-10052,Hollowbrook Freight,1679.52,2025-10-26
+PO-10053,Hollowbrook Freight,1746.23,2025-11-13
+PO-10054,Hollowbrook Freight,4778.81,2025-11-11
+PO-10055,Hollowbrook Freight,2414.43,2025-12-07
+PO-10056,Hollowbrook Freight,4544.31,2025-12-09
+PO-10057,Hollowbrook Freight,2074.82,2025-12-10
+PO-10058,Ironpetal Hardware,6653.96,2024-12-27
+PO-10059,Ironpetal Hardware,8315.36,2025-01-03
+PO-10060,Ironpetal Hardware,7828.24,2025-02-16
+PO-10061,Ironpetal Hardware,2636.28,2025-03-19
+PO-10062,Ironpetal Hardware,8956.05,2025-04-10
+PO-10063,Ironpetal Hardware,5672.49,2025-04-13
+PO-10064,Ironpetal Hardware,8840.45,2025-04-27
+PO-10065,Ironpetal Hardware,4876.48,2025-04-26
+PO-10066,Ironpetal Hardware,1914.68,2025-05-18
+PO-10067,Ironpetal Hardware,5297.83,2025-06-05
+PO-10068,Ironpetal Hardware,2775.10,2025-06-25
+PO-10069,Ironpetal Hardware,2263.01,2025-06-22
+PO-10070,Ironpetal Hardware,5720.36,2025-06-27
+PO-10071,Ironpetal Hardware,5773.92,2025-06-30
+PO-10072,Ironpetal Hardware,3049.79,2025-07-04
+PO-10073,Ironpetal Hardware,6993.51,2025-07-03
+PO-10074,Ironpetal Hardware,2942.42,2025-07-11
+PO-10075,Ironpetal Hardware,8341.42,2025-07-15
+PO-10076,Ironpetal Hardware,2979.59,2025-07-26
+PO-10077,Ironpetal Hardware,2385.96,2025-07-29
+PO-10078,Ironpetal Hardware,4160.58,2025-08-03
+PO-10079,Ironpetal Hardware,7423.00,2025-08-04
+PO-10080,Ironpetal Hardware,8698.87,2025-09-05
+PO-10081,Ironpetal Hardware,5615.84,2025-10-06
+PO-10082,Ironpetal Hardware,5530.83,2025-09-30
+PO-10083,Ironpetal Hardware,5975.87,2025-10-22
+PO-10084,Ironpetal Hardware,3008.44,2025-11-03
+PO-10085,Ironpetal Hardware,5298.89,2025-11-10
+PO-10086,Ironpetal Hardware,6991.93,2025-11-16
+PO-10087,Ironpetal Hardware,3223.86,2025-12-08
+PO-10088,Juniper Gate Staffing,3384.23,2024-12-19
+PO-10089,Juniper Gate Staffing,10191.26,2025-01-07
+PO-10090,Juniper Gate Staffing,7418.23,2025-01-04
+PO-10091,Juniper Gate Staffing,10852.65,2025-01-27
+PO-10092,Juniper Gate Staffing,7393.33,2025-02-27
+PO-10093,Juniper Gate Staffing,6611.58,2025-03-19
+PO-10094,Juniper Gate Staffing,10628.26,2025-03-27
+PO-10095,Juniper Gate Staffing,2935.36,2025-04-16
+PO-10096,Juniper Gate Staffing,3608.23,2025-04-10
+PO-10097,Juniper Gate Staffing,7399.95,2025-04-18
+PO-10098,Juniper Gate Staffing,9498.42,2025-05-08
+PO-10099,Juniper Gate Staffing,3012.12,2025-05-19
+PO-10100,Juniper Gate Staffing,5284.61,2025-05-27
+PO-10101,Juniper Gate Staffing,6197.46,2025-06-23
+PO-10102,Juniper Gate Staffing,10758.36,2025-06-30
+PO-10103,Juniper Gate Staffing,7274.23,2025-07-11
+PO-10104,Juniper Gate Staffing,4431.29,2025-07-21
+PO-10105,Juniper Gate Staffing,10056.93,2025-07-18
+PO-10106,Juniper Gate Staffing,2439.37,2025-08-12
+PO-10107,Juniper Gate Staffing,11927.17,2025-08-09
+PO-10108,Juniper Gate Staffing,7319.28,2025-08-30
+PO-10109,Juniper Gate Staffing,8364.82,2025-08-31
+PO-10110,Juniper Gate Staffing,4297.70,2025-09-03
+PO-10111,Juniper Gate Staffing,2600.86,2025-09-17
+PO-10112,Juniper Gate Staffing,7395.62,2025-09-13
+PO-10113,Juniper Gate Staffing,5635.80,2025-10-18
+PO-10114,Juniper Gate Staffing,6875.68,2025-10-22
+PO-10115,Juniper Gate Staffing,2821.07,2025-10-23
+PO-10116,Juniper Gate Staffing,4066.07,2025-11-04
+PO-10117,Juniper Gate Staffing,7647.37,2025-11-14
+PO-10118,Juniper Gate Staffing,9645.16,2025-11-21
+PO-10119,Kestrelwood Furniture,12656.95,2024-12-25
+PO-10120,Kestrelwood Furniture,8838.38,2025-01-04
+PO-10121,Kestrelwood Furniture,3790.00,2025-01-04
+PO-10122,Kestrelwood Furniture,5403.52,2025-01-23
+PO-10123,Kestrelwood Furniture,7222.92,2025-02-07
+PO-10124,Kestrelwood Furniture,9209.01,2025-03-08
+PO-10125,Kestrelwood Furniture,10249.13,2025-03-14
+PO-10126,Kestrelwood Furniture,3034.17,2025-03-31
+PO-10127,Kestrelwood Furniture,9673.84,2025-04-04
+PO-10128,Kestrelwood Furniture,13859.94,2025-04-06
+PO-10129,Kestrelwood Furniture,9791.79,2025-04-16
+PO-10130,Kestrelwood Furniture,14099.54,2025-04-29
+PO-10131,Kestrelwood Furniture,14722.93,2025-05-17
+PO-10132,Kestrelwood Furniture,4976.86,2025-06-24
+PO-10133,Kestrelwood Furniture,13263.90,2025-06-24
+PO-10134,Kestrelwood Furniture,3204.12,2025-06-21
+PO-10135,Kestrelwood Furniture,8763.95,2025-07-04
+PO-10136,Kestrelwood Furniture,12771.45,2025-07-04
+PO-10137,Kestrelwood Furniture,3736.17,2025-07-21
+PO-10138,Kestrelwood Furniture,5259.61,2025-08-09
+PO-10139,Kestrelwood Furniture,13223.73,2025-08-17
+PO-10140,Kestrelwood Furniture,4216.53,2025-09-08
+PO-10141,Kestrelwood Furniture,14117.75,2025-09-07
+PO-10142,Kestrelwood Furniture,10067.16,2025-09-27
+PO-10143,Kestrelwood Furniture,4867.20,2025-10-02
+PO-10144,Kestrelwood Furniture,7144.88,2025-09-30
+PO-10145,Kestrelwood Furniture,12600.85,2025-10-16
+PO-10146,Kestrelwood Furniture,12594.24,2025-11-26
+PO-10147,Kestrelwood Furniture,3377.98,2025-12-03
+PO-10148,Oakthimble Electrical,5007.11,2025-01-13
+PO-10149,Oakthimble Electrical,11691.53,2025-01-13
+PO-10150,Oakthimble Electrical,6158.52,2025-01-21
+PO-10151,Oakthimble Electrical,18424.84,2025-01-24
+PO-10152,Oakthimble Electrical,5204.40,2025-02-12
+PO-10153,Oakthimble Electrical,7130.40,2025-02-13
+PO-10154,Oakthimble Electrical,16672.15,2025-02-21
+PO-10155,Oakthimble Electrical,12228.84,2025-03-11
+PO-10156,Oakthimble Electrical,5978.82,2025-04-01
+PO-10157,Oakthimble Electrical,11578.20,2025-03-31
+PO-10158,Oakthimble Electrical,10138.19,2025-04-07
+PO-10159,Oakthimble Electrical,6587.63,2025-04-20
+PO-10160,Oakthimble Electrical,13760.40,2025-05-10
+PO-10161,Oakthimble Electrical,18477.71,2025-05-20
+PO-10162,Oakthimble Electrical,10463.57,2025-06-18
+PO-10163,Oakthimble Electrical,9153.45,2025-06-26
+PO-10164,Oakthimble Electrical,10152.56,2025-07-01
+PO-10165,Oakthimble Electrical,16476.32,2025-07-21
+PO-10166,Oakthimble Electrical,10514.77,2025-07-19
+PO-10167,Oakthimble Electrical,18825.22,2025-07-24
+PO-10168,Oakthimble Electrical,4246.80,2025-07-24
+PO-10169,Oakthimble Electrical,16876.04,2025-08-04
+PO-10170,Oakthimble Electrical,6352.44,2025-08-07
+PO-10171,Oakthimble Electrical,16897.81,2025-08-20
+PO-10172,Oakthimble Electrical,5248.41,2025-09-02
+PO-10173,Oakthimble Electrical,9923.72,2025-09-03
+PO-10174,Oakthimble Electrical,15154.21,2025-09-12
+PO-10175,Oakthimble Electrical,15487.51,2025-10-26
+PO-10176,Oakthimble Electrical,4649.66,2025-11-25
+PO-10177,Oakthimble Electrical,10300.77,2025-12-08
+PO-10178,Oakthimble Electrical,6530.06,2025-12-16
+PO-10179,Pebblewick Machinery,14339.89,2024-12-24
+PO-10180,Pebblewick Machinery,24871.52,2024-12-19
+PO-10181,Pebblewick Machinery,14099.11,2025-01-21
+PO-10182,Pebblewick Machinery,18941.71,2025-02-03
+PO-10183,Pebblewick Machinery,8656.65,2025-02-27
+PO-10184,Pebblewick Machinery,18676.76,2025-02-28
+PO-10185,Pebblewick Machinery,14357.61,2025-03-07
+PO-10186,Pebblewick Machinery,24716.81,2025-03-21
+PO-10187,Pebblewick Machinery,22860.38,2025-04-08
+PO-10188,Pebblewick Machinery,27240.42,2025-05-10
+PO-10189,Pebblewick Machinery,23641.40,2025-05-11
+PO-10190,Pebblewick Machinery,15618.61,2025-06-04
+PO-10191,Pebblewick Machinery,19277.61,2025-06-09
+PO-10192,Pebblewick Machinery,6930.41,2025-06-19
+PO-10193,Pebblewick Machinery,15691.11,2025-06-29
+PO-10194,Pebblewick Machinery,10049.99,2025-07-21
+PO-10195,Pebblewick Machinery,27795.86,2025-08-04
+PO-10196,Pebblewick Machinery,12624.40,2025-08-09
+PO-10197,Pebblewick Machinery,25029.13,2025-08-28
+PO-10198,Pebblewick Machinery,15825.23,2025-09-07
+PO-10199,Pebblewick Machinery,9057.63,2025-09-24
+PO-10200,Pebblewick Machinery,6708.06,2025-10-03
+PO-10201,Pebblewick Machinery,25087.81,2025-09-26
+PO-10202,Pebblewick Machinery,19603.35,2025-10-16
+PO-10203,Pebblewick Machinery,5877.71,2025-10-07
+PO-10204,Pebblewick Machinery,6954.37,2025-10-19
+PO-10205,Pebblewick Machinery,6659.53,2025-11-04
+PO-10206,Pebblewick Machinery,16599.09,2025-11-16
+PO-10207,Pebblewick Machinery,22816.46,2025-11-28
+PO-10208,Pebblewick Machinery,9654.31,2025-12-14
+PO-10209,Ravenbloom Marketing,24088.78,2024-12-13
+PO-10210,Ravenbloom Marketing,8095.54,2025-01-12
+PO-10211,Ravenbloom Marketing,11283.06,2025-01-23
+PO-10212,Ravenbloom Marketing,6636.49,2025-01-14
+PO-10213,Ravenbloom Marketing,27043.73,2025-01-13
+PO-10214,Ravenbloom Marketing,21152.57,2025-02-12
+PO-10215,Ravenbloom Marketing,8433.06,2025-03-02
+PO-10216,Ravenbloom Marketing,8001.20,2025-03-05
+PO-10217,Ravenbloom Marketing,27999.88,2025-02-25
+PO-10218,Ravenbloom Marketing,10109.94,2025-03-23
+PO-10219,Ravenbloom Marketing,7591.82,2025-04-03
+PO-10220,Ravenbloom Marketing,18018.03,2025-04-01
+PO-10221,Ravenbloom Marketing,18565.03,2025-04-14
+PO-10222,Ravenbloom Marketing,9127.61,2025-04-29
+PO-10223,Ravenbloom Marketing,21943.37,2025-05-17
+PO-10224,Ravenbloom Marketing,19733.86,2025-06-01
+PO-10225,Ravenbloom Marketing,22987.84,2025-06-13
+PO-10226,Ravenbloom Marketing,19307.60,2025-06-14
+PO-10227,Ravenbloom Marketing,28701.07,2025-06-26
+PO-10228,Ravenbloom Marketing,21611.52,2025-07-08
+PO-10229,Ravenbloom Marketing,17450.45,2025-07-23
+PO-10230,Ravenbloom Marketing,11314.76,2025-08-12
+PO-10231,Ravenbloom Marketing,9767.94,2025-08-16
+PO-10232,Ravenbloom Marketing,8156.86,2025-08-19
+PO-10233,Ravenbloom Marketing,7172.63,2025-08-23
+PO-10234,Ravenbloom Marketing,31845.22,2025-09-01
+PO-10235,Ravenbloom Marketing,32400.11,2025-09-13
+PO-10236,Ravenbloom Marketing,27197.45,2025-10-02
+PO-10237,Ravenbloom Marketing,28227.78,2025-10-18
+PO-10238,Ravenbloom Marketing,16125.01,2025-11-12
+PO-10239,Ravenbloom Marketing,10286.00,2025-11-15
+PO-10240,Ravenbloom Marketing,16415.46,2025-11-24
+PO-10241,Thistledown Software,29865.47,2024-12-18
+PO-10242,Thistledown Software,25948.80,2024-12-29
+PO-10243,Thistledown Software,20063.17,2025-01-22
+PO-10244,Thistledown Software,28826.77,2025-02-09
+PO-10245,Thistledown Software,40736.68,2025-02-17
+PO-10246,Thistledown Software,23699.17,2025-02-12
+PO-10247,Thistledown Software,24644.90,2025-03-09
+PO-10248,Thistledown Software,39462.72,2025-03-11
+PO-10249,Thistledown Software,26952.55,2025-04-13
+PO-10250,Thistledown Software,35184.73,2025-04-29
+PO-10251,Thistledown Software,25197.71,2025-05-08
+PO-10252,Thistledown Software,28130.08,2025-05-26
+PO-10253,Thistledown Software,14666.99,2025-06-07
+PO-10254,Thistledown Software,10829.83,2025-06-07
+PO-10255,Thistledown Software,9806.82,2025-06-08
+PO-10256,Thistledown Software,29223.39,2025-06-13
+PO-10257,Thistledown Software,44098.53,2025-06-29
+PO-10258,Thistledown Software,38562.63,2025-07-26
+PO-10259,Thistledown Software,10924.50,2025-08-22
+PO-10260,Thistledown Software,28451.50,2025-08-28
+PO-10261,Thistledown Software,28262.65,2025-09-08
+PO-10262,Thistledown Software,33311.24,2025-09-03
+PO-10263,Thistledown Software,35265.14,2025-11-10
+PO-10264,Thistledown Software,10327.73,2025-11-10
+PO-10265,Thistledown Software,10896.03,2025-11-26
+PO-10266,Thistledown Software,35770.65,2025-11-18
+PO-10267,Thistledown Software,20087.38,2025-12-18
+PO-10268,Thistledown Software,23523.69,2025-12-11
+PO-10269,Thistledown Software,14277.14,2025-12-14
+PO-10270,Yarrowgate Properties,91260.00,2024-12-14
+PO-10271,Bluefern Coffee Service,1099.27,2025-08-14
+PO-10272,Bluefern Coffee Service,1398.12,2025-10-09
+PO-10273,Lanternfish Print Shop,1377.48,2025-10-27
+PO-10274,Quickacorn Couriers,1159.78,2025-05-05
+PO-10275,Quickacorn Couriers,1042.77,2025-06-16

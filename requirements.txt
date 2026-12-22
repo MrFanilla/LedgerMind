@@ -1,0 +1,2 @@
+# Only the tests need this. The app itself needs nothing installed.
+pytest==9.2.0

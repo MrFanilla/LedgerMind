@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>LedgerMind — Multi-Agent AP Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-block">
+        <div class="brand"><span class="mark" aria-hidden="true">L</span> LedgerMind</div>
+        <p>Multi-agent accounts payable &amp; business analytics copilot</p>
+      </div>
+      <div class="actions">
+        <!-- The file input is hidden visually but still reachable by keyboard; the label is what people see. -->
+        <input id="csvInput" class="visually-hidden" type="file" accept=".csv" />
+        <label class="btn secondary" for="csvInput">Upload CSV</label>
+        <button id="memoBtn" class="btn secondary" type="button" disabled>Export memo</button>
+        <button id="demoBtn" class="btn" type="button">Run demo dataset</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Invoice review, with agents that check each other.</h1>
+        <p>LedgerMind validates invoice batches, builds an analytics dashboard, flags duplicate and anomalous payments, challenges weak findings, and drafts an audit-ready memo — with a human approving every recommendation.</p>
+        <div class="badges">
+          <span>Synthetic data only</span><span>Human approval required</span><span>QuickBooks-ready adapter</span>
+        </div>
+      </div>
+      <div class="hero-stat">
+        <span id="heroCount">—</span>
+        <small>invoices ready for review</small>
+      </div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-label="Key figures"></section>
+
+    <section class="grid two">
+      <article class="card">
+        <div class="card-head"><h2>Agent workflow</h2><span id="runStatus" class="pill" role="status">Not run yet</span></div>
+        <ol id="timeline" class="timeline"></ol>
+      </article>
+      <article class="card">
+        <div class="card-head"><h2>Spend by vendor</h2><span id="vendorNote" class="muted">Top vendors</span></div>
+        <div id="vendorChart" class="bars"></div>
+        <div class="card-head sub"><h2>Spend by month</h2><span id="monthNote" class="muted">Invoice date</span></div>
+        <div id="monthChart" class="columns"></div>
+      </article>
+    </section>
+
+    <section class="card">
+      <div class="card-head wrap">
+        <div>
+          <h2>Exceptions for human review</h2>
+          <p class="muted">Every flag includes evidence, confidence, and a recommended action. Nothing auto-pays.</p>
+        </div>
+        <div class="filters">
+          <select id="severityFilter" aria-label="Filter by severity"><option value="all">All severities</option><option>High</option><option>Medium</option><option>Low</option><option value="removed">Removed flags</option></select>
+          <input id="searchInput" type="search" aria-label="Search vendor or invoice" placeholder="Search vendor or invoice…" />
+        </div>
+      </div>
+      <div class="review-bar">
+        <span id="rowCount">No exceptions yet</span>
+        <span id="reviewCount"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Severity</th><th>Type</th><th>Invoice</th><th>Vendor</th><th class="num-col">Amount</th><th>Evidence</th><th>Confidence</th><th>Decision</th></tr></thead>
+          <tbody id="exceptionsBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="grid two">
+      <article class="card">
+        <h2>Executive summary</h2>
+        <div id="summary" class="summary"></div>
+      </article>
+      <article class="card explain">
+        <h2>How to explain this project</h2>
+        <p><strong>Problem:</strong> AP teams manually review invoice batches and can miss duplicates or unusual payments.</p>
+        <p><strong>Solution:</strong> specialized agents divide validation, analytics, risk detection, skeptical review, and reporting.</p>
+        <p><strong>Control:</strong> deterministic calculations, evidence for every flag, and human approval before action.</p>
+        <p><strong>Next:</strong> read-only QuickBooks Online sandbox import for Bills, Vendors, and Payments through the same adapter.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>LedgerMind demo • Synthetic data • Built as a business analytics + AI portfolio project</footer>
+  <script src="demo-results.js"></script>
+  <script src="memo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

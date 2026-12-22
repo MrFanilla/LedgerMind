@@ -1,0 +1,127 @@
+record_id,kind,type,related_record_id,explanation
+BILL-00064,look_alike,over_po,,"About 1% over the PO, inside the 2% allowance"
+BILL-00108,look_alike,over_po,,"About 1% over the PO, inside the 2% allowance"
+BILL-00152,look_alike,over_po,,"About 1% over the PO, inside the 2% allowance"
+BILL-00632,look_alike,over_po,,"About 1% over the PO, inside the 2% allowance"
+BILL-00975,look_alike,over_po,,"About 1% over the PO, inside the 2% allowance"
+BILL-00051,look_alike,possible_duplicate,BILL-00009,A regular bill for the same amount every 14 days
+BILL-00101,look_alike,possible_duplicate,BILL-00051,A regular bill for the same amount every 14 days
+BILL-00140,look_alike,possible_duplicate,BILL-00101,A regular bill for the same amount every 14 days
+BILL-00177,look_alike,possible_duplicate,BILL-00140,A regular bill for the same amount every 14 days
+BILL-00234,look_alike,possible_duplicate,BILL-00177,A regular bill for the same amount every 14 days
+BILL-00278,look_alike,possible_duplicate,BILL-00234,A regular bill for the same amount every 14 days
+BILL-00317,look_alike,possible_duplicate,BILL-00278,A regular bill for the same amount every 14 days
+BILL-00368,look_alike,possible_duplicate,BILL-00317,A regular bill for the same amount every 14 days
+BILL-00420,look_alike,possible_duplicate,BILL-00368,A regular bill for the same amount every 14 days
+BILL-00461,look_alike,possible_duplicate,BILL-00420,A regular bill for the same amount every 14 days
+BILL-00499,look_alike,possible_duplicate,BILL-00461,A regular bill for the same amount every 14 days
+BILL-00545,look_alike,possible_duplicate,BILL-00499,A regular bill for the same amount every 14 days
+BILL-00579,look_alike,possible_duplicate,BILL-00545,A regular bill for the same amount every 14 days
+BILL-00628,look_alike,possible_duplicate,BILL-00579,A regular bill for the same amount every 14 days
+BILL-00681,look_alike,possible_duplicate,BILL-00628,A regular bill for the same amount every 14 days
+BILL-00731,look_alike,possible_duplicate,BILL-00681,A regular bill for the same amount every 14 days
+BILL-00770,look_alike,possible_duplicate,BILL-00731,A regular bill for the same amount every 14 days
+BILL-00817,look_alike,possible_duplicate,BILL-00770,A regular bill for the same amount every 14 days
+BILL-00858,look_alike,possible_duplicate,BILL-00817,A regular bill for the same amount every 14 days
+BILL-00894,look_alike,possible_duplicate,BILL-00858,A regular bill for the same amount every 14 days
+BILL-00938,look_alike,possible_duplicate,BILL-00894,A regular bill for the same amount every 14 days
+BILL-00980,look_alike,possible_duplicate,BILL-00938,A regular bill for the same amount every 14 days
+BILL-01026,look_alike,possible_duplicate,BILL-00980,A regular bill for the same amount every 14 days
+BILL-01075,look_alike,possible_duplicate,BILL-01026,A regular bill for the same amount every 14 days
+BILL-01112,look_alike,possible_duplicate,BILL-01075,A regular bill for the same amount every 14 days
+BILL-01150,look_alike,possible_duplicate,BILL-01112,A regular bill for the same amount every 14 days
+BILL-00454,look_alike,unusual_amount,,"Much larger than usual, but a PO approves this amount"
+BILL-00569,look_alike,unusual_amount,,"Much larger than usual, but a PO approves this amount"
+BILL-00742,look_alike,unusual_amount,,"Much larger than usual, but a PO approves this amount"
+BILL-00936,look_alike,unusual_amount,,"Much larger than usual, but a PO approves this amount"
+BILL-00998,look_alike,unusual_amount,,"Much larger than usual, but a PO approves this amount"
+BILL-00282,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00302,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00336,planted_error,no_valid_po,,The PO number does not exist
+BILL-00398,planted_error,no_valid_po,,The PO number does not exist
+BILL-00462,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00465,planted_error,no_valid_po,,The PO number does not exist
+BILL-00484,planted_error,no_valid_po,,The PO number does not exist
+BILL-00644,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00806,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00826,planted_error,no_valid_po,,The PO number does not exist
+BILL-00942,planted_error,no_valid_po,,The PO number does not exist
+BILL-01117,planted_error,no_valid_po,,"The invoice is $1,000 or more and has no PO number"
+BILL-00022,planted_error,over_po,,The total billed is about 20% over the PO
+BILL-00095,planted_error,over_po,,The total billed is about 10% over the PO
+BILL-00100,planted_error,over_po,,The total billed is about 5% over the PO
+BILL-00160,planted_error,over_po,BILL-00116,The repeated bill takes the PO over its amount
+BILL-00207,planted_error,over_po,BILL-00179,The repeated bill takes the PO over its amount
+BILL-00231,planted_error,over_po,,The total billed is about 11% over the PO
+BILL-00248,planted_error,over_po,,The total billed is about 13% over the PO
+BILL-00254,planted_error,over_po,BILL-00136,The repeated bill takes the PO over its amount
+BILL-00256,planted_error,over_po,BILL-00122,The repeated bill takes the PO over its amount
+BILL-00324,planted_error,over_po,,The total billed is about 17% over the PO
+BILL-00417,planted_error,over_po,BILL-00404,The repeated bill takes the PO over its amount
+BILL-00458,planted_error,over_po,BILL-00433,The repeated bill takes the PO over its amount
+BILL-00503,planted_error,over_po,BILL-00400,The repeated bill takes the PO over its amount
+BILL-00507,planted_error,over_po,,The total billed is about 20% over the PO
+BILL-00524,planted_error,over_po,BILL-00516,The repeated bill takes the PO over its amount
+BILL-00561,planted_error,over_po,,The total billed is about 19% over the PO
+BILL-00637,planted_error,over_po,,The total billed is about 20% over the PO
+BILL-00699,planted_error,over_po,BILL-00601,The repeated bill takes the PO over its amount
+BILL-00717,planted_error,over_po,BILL-00677,The repeated bill takes the PO over its amount
+BILL-00727,planted_error,over_po,BILL-00714,The repeated bill takes the PO over its amount
+BILL-00738,planted_error,over_po,,The total billed is about 6% over the PO
+BILL-00772,planted_error,over_po,,The total billed is about 9% over the PO
+BILL-00937,planted_error,over_po,BILL-00925,The repeated bill takes the PO over its amount
+BILL-01092,planted_error,over_po,,The total billed is about 13% over the PO
+BILL-00141,planted_error,possible_duplicate,BILL-00118,"Same vendor and amount within 14 days, with a different number"
+BILL-00207,planted_error,possible_duplicate,BILL-00179,"Same vendor and amount within 14 days, with a different number"
+BILL-00266,planted_error,possible_duplicate,BILL-00249,"Same vendor and amount within 14 days, with a different number"
+BILL-00319,planted_error,possible_duplicate,BILL-00307,"Same vendor and amount within 14 days, with a different number"
+BILL-00341,planted_error,possible_duplicate,BILL-00330,"Same vendor and amount within 14 days, with a different number"
+BILL-00407,planted_error,possible_duplicate,BILL-00388,"Same vendor and amount within 14 days, with a different number"
+BILL-00417,planted_error,possible_duplicate,BILL-00404,"Same vendor and amount within 14 days, with a different number"
+BILL-00458,planted_error,possible_duplicate,BILL-00433,"Same vendor and amount within 14 days, with a different number"
+BILL-00524,planted_error,possible_duplicate,BILL-00516,"Same vendor and amount within 14 days, with a different number"
+BILL-00595,planted_error,possible_duplicate,BILL-00575,"Same vendor and amount within 14 days, with a different number"
+BILL-00727,planted_error,possible_duplicate,BILL-00714,"Same vendor and amount within 14 days, with a different number"
+BILL-00937,planted_error,possible_duplicate,BILL-00925,"Same vendor and amount within 14 days, with a different number"
+BILL-00160,planted_error,repeated_invoice_number,BILL-00116,Same vendor and invoice number as an earlier bill
+BILL-00254,planted_error,repeated_invoice_number,BILL-00136,Same vendor and invoice number as an earlier bill
+BILL-00256,planted_error,repeated_invoice_number,BILL-00122,Same vendor and invoice number as an earlier bill
+BILL-00264,planted_error,repeated_invoice_number,BILL-00237,Same vendor and invoice number as an earlier bill
+BILL-00503,planted_error,repeated_invoice_number,BILL-00400,Same vendor and invoice number as an earlier bill
+BILL-00509,planted_error,repeated_invoice_number,BILL-00494,Same vendor and invoice number as an earlier bill
+BILL-00629,planted_error,repeated_invoice_number,BILL-00512,Same vendor and invoice number as an earlier bill
+BILL-00642,planted_error,repeated_invoice_number,BILL-00594,Same vendor and invoice number as an earlier bill
+BILL-00699,planted_error,repeated_invoice_number,BILL-00601,Same vendor and invoice number as an earlier bill
+BILL-00717,planted_error,repeated_invoice_number,BILL-00677,Same vendor and invoice number as an earlier bill
+BILL-00790,planted_error,repeated_invoice_number,BILL-00721,Same vendor and invoice number as an earlier bill
+BILL-00836,planted_error,repeated_invoice_number,BILL-00740,Same vendor and invoice number as an earlier bill
+BILL-00019,planted_error,total_mismatch,,The total is $5.24 more than subtotal plus tax
+BILL-00049,planted_error,total_mismatch,,The total is $2.97 more than subtotal plus tax
+BILL-00081,planted_error,total_mismatch,,The total is $5.26 more than subtotal plus tax
+BILL-00130,planted_error,total_mismatch,,The total is $7.96 more than subtotal plus tax
+BILL-00329,planted_error,total_mismatch,,The total is $13.01 more than subtotal plus tax
+BILL-00597,planted_error,total_mismatch,,The total is $12.51 more than subtotal plus tax
+BILL-00655,planted_error,total_mismatch,,The total is $9.39 more than subtotal plus tax
+BILL-00771,planted_error,total_mismatch,,The total is $9.81 more than subtotal plus tax
+BILL-00792,planted_error,total_mismatch,,The total is $3.89 more than subtotal plus tax
+BILL-00809,planted_error,total_mismatch,,The total is $5.21 more than subtotal plus tax
+BILL-01063,planted_error,total_mismatch,,The total is $3.75 more than subtotal plus tax
+BILL-01107,planted_error,total_mismatch,,The total is $3.20 more than subtotal plus tax
+BILL-00306,planted_error,unreadable_row,,The subtotal is not a number
+BILL-00588,planted_error,unreadable_row,,The total is blank
+BILL-00722,planted_error,unreadable_row,,The invoice date does not exist
+BILL-00853,planted_error,unreadable_row,,The vendor is not on the vendor list
+BILL-00902,planted_error,unreadable_row,,The invoice number is blank
+BILL-00960,planted_error,unreadable_row,,The due date is blank
+BILL-00352,planted_error,unusual_amount,,"About 4.4 times this vendor's typical bill, with no PO"
+BILL-00365,planted_error,unusual_amount,,"About 5.0 times this vendor's typical bill, with no PO"
+BILL-00481,planted_error,unusual_amount,,"About 4.9 times this vendor's typical bill, with no PO"
+BILL-00523,planted_error,unusual_amount,,"About 4.8 times this vendor's typical bill, with no PO"
+BILL-00657,planted_error,unusual_amount,,"About 5.3 times this vendor's typical bill, with no PO"
+BILL-00829,planted_error,unusual_amount,,"About 4.5 times this vendor's typical bill, with no PO"
+BILL-00884,planted_error,unusual_amount,,"About 4.7 times this vendor's typical bill, with no PO"
+BILL-00910,planted_error,unusual_amount,,"About 4.3 times this vendor's typical bill, with no PO"
+BILL-01035,planted_error,unusual_amount,,"About 4.3 times this vendor's typical bill, with no PO"
+BILL-01065,planted_error,unusual_amount,,"About 5.2 times this vendor's typical bill, with no PO"
+BILL-01072,planted_error,unusual_amount,,"About 5.2 times this vendor's typical bill, with no PO"
+BILL-01088,planted_error,unusual_amount,,"About 4.4 times this vendor's typical bill, with no PO"
